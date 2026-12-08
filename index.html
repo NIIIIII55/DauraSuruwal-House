@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DauraSuruwal House – Men's Traditional Nepali Wear</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>DauraSuruwal House</h1>
+    <nav class="main-nav">
+      <a href="#hero">Home</a>
+      <a href="#fitSection">Size Guide</a>
+      <a href="#productGrid">Shop</a>
+      <a href="#culture">About</a>
+    </nav>
+    <div class="header-actions">
+      <input id="search" type="text" placeholder="Search traditional wear..." />
+      <button id="wishlistBtn">❤ Wishlist (<span id="wishCount">0</span>)</button>
+      <button id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</button>
+    </div>
+  </header>
+
+  <section id="hero">
+    <div class="hero-content">
+      <h2>Authentic Nepali Menswear</h2>
+      <p>Daura-Suruwal, Dhaka Topi, Waistcoats & Festival Sets — buy or rent for weddings and festivals.</p>
+      <a href="#productGrid" class="hero-btn">Shop Now</a>
+    </div>
+  </section>
+
+
+  <section id="fitSection">
+    <h2>Find Your Size</h2>
+    <p class="hint">Traditional wear is tailored to measurements. Enter yours (inches for chest/waist):</p>
+    <form id="fitForm">
+      <input type="number" id="chest" placeholder="Chest (inches)" required />
+      <input type="number" id="waist" placeholder="Waist (inches)" required />
+      <input type="number" id="height" placeholder="Height (cm)" required />
+      <button type="submit">Get My Size</button>
+    </form>
+    <p id="sizeResult"></p>
+    <label><input type="checkbox" id="onlyMySize" /> Show only my size</label>
+
+    <details>
+      <summary>Size Chart (inches)</summary>
+      <table class="size-chart">
+        <tr><th>Size</th><th>Chest</th><th>Waist</th><th>Daura Length</th></tr>
+        <tr><td>S</td><td>34–36</td><td>28–30</td><td>26"</td></tr>
+        <tr><td>M</td><td>37–39</td><td>31–33</td><td>27"</td></tr>
+        <tr><td>L</td><td>40–43</td><td>34–37</td><td>28"</td></tr>
+        <tr><td>XL</td><td>44–46</td><td>38–41</td><td>29"</td></tr>
+      </table>
+    </details>
+  </section>
+
+  <section id="filters">
+    <select id="categoryFilter">
+      <option value="All">All Categories</option>
+      <option>Daura-Suruwal Set</option>
+      <option>Dhaka Topi</option>
+      <option>Waistcoat</option>
+      <option>Patuka</option>
+      <option>Festival Bundle</option>
+      <option>Wedding Set</option>
+    </select>
+    <select id="sortFilter">
+      <option value="default">Sort: Default</option>
+      <option value="low">Price: Low → High</option>
+      <option value="high">Price: High → Low</option>
+    </select>
+  </section>
+
+  <main id="productGrid"></main>
+
+  <section id="culture">
+    <h2>About the Daura-Suruwal</h2>
+    <p>The Daura-Suruwal is Nepal's national dress for men — a double-breasted, cross-tied shirt (daura) paired with loose trousers (suruwal), traditionally worn with a dhaka topi and a patuka waist sash. It remains the standard attire for weddings, Dashain and Tihar festivals, and formal ceremonies across Nepal.</p>
+  </section>
+
+  <footer id="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h3>DauraSuruwal House</h3>
+        <p>Authentic Nepali menswear, tailored to tradition.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#productGrid">Shop</a></li>
+          <li><a href="#fitSection">Size Guide</a></li>
+          <li><a href="#culture">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <address>
+          Written by DauraSuruwal House.<br />
+          Visit us at:<br />
+          Kathmandu, Nepal<br />
+          <a href="mailto:info@daurasuruwalhouse.com">info@daurasuruwalhouse.com</a>
+        </address>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2026 DauraSuruwal House. All rights reserved.</p>
+  </footer>
+
+  <!-- NEW OVERLAY -->
+  <div id="sidebarOverlay" class="hidden"></div>
+
+  <aside id="cartSidebar" class="hidden">
+    <div class="sidebar-header">
+      <h2>Your Cart</h2>
+      <button class="sidebar-close-btn" id="closeCart">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <div id="cartTotal"></div>
+    <button id="checkoutBtn">Checkout</button>
+  </aside>
+
+  <aside id="wishlistSidebar" class="hidden">
+    <div class="sidebar-header">
+      <h2>Your Wishlist</h2>
+      <button class="sidebar-close-btn" id="closeWishlist">✕</button>
+    </div>
+    <div id="wishlistItems"></div>
+  </aside>
+
+  <div id="productModal" class="hidden"></div>
+  <div id="checkoutModal" class="hidden"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
